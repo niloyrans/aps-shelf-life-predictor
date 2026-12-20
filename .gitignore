@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.zip
+APS-Predictor-*.html
+aps-source-for-ai.txt
+.DS_Store
+Thumbs.db
